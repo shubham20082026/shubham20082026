@@ -3,7 +3,7 @@
 
 <!-- NEON HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:7C3AED,100:00D9FF&height=240&section=header&text=Shubham%20Parmar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descAlignY=57&descSize=18" width="100%" alt="Shubham Parmar — Engineering Ideas Into Reality" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:7C3AED,100:00D9FF&height=240&section=header&text=Shubham%20Parmar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Engineering%20Ideas%20Into%20Reality&descAlignY=57&descSize=18" width="100%" alt="Shubham Parmar — Engineering Ideas Into Reality" />
 </p>
 
 <!-- ANIMATED INTRO -->
