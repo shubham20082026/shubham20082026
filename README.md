@@ -3,12 +3,12 @@
 
 <!-- NEON HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:7C3AED,100:00D9FF&height=240&section=header&text=Shubham%20Parmar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=LEARN%20%20%2F%20%20BUILD%20%20%2F%20%20LEVEL%20UP&descAlignY=57&descSize=18" width="100%" alt="Shubham Parmar — Learn / Build / Level Up" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:7C3AED,100:00D9FF&height=240&section=header&text=Shubham%20Parmar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descAlignY=57&descSize=18" width="100%" alt="Shubham Parmar — Engineering Ideas Into Reality" />
 </p>
 
 <!-- ANIMATED INTRO -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&height=60&lines=B.Tech+CSE+%40+MIT+Bengaluru;Software+Development+%7C+Problem+Solving;Turning+Ideas+Into+Working+Software;Learn.+Build.+Improve.+Repeat." width="100%" alt="B.Tech CSE at MIT Bengaluru | Software Development | Problem Solving" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&height=60&lines=B.Tech+CSE+%40+MIT+Bengaluru;Software+Development+%7C+Problem+Solving;Turning+Ideas+Into+Working+Software" width="100%" alt="B.Tech CSE at MIT Bengaluru | Software Development | Problem Solving" />
 </p>
 
 <!-- NAVIGATION -->
@@ -87,6 +87,8 @@
     <td width="50%" align="center" valign="top">
       <h3>⚡ AXIOM_zero</h3>
       <strong>HackSprint 2026</strong>
+      <br>
+      <sub>Team Lead</sub>
       <br><br>
       A cybersecurity-focused platform prototype exploring threat monitoring, detection workflows, and automated security response.
       <br><br>
@@ -113,14 +115,16 @@
       <br><br>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3>🟣 RoleRadar</h3>
-      <strong>OpenAI Showcase Finale 2026</strong>
+      <h3>🟣 PurchaseLens</h3>
+      <strong>PRAVRITTI 3.0</strong>
+      <br>
+      <sub>Team Lead</sub>
       <br><br>
-      An application exploring internship discovery, skill matching, and early-career opportunity research.
+      A financial decision-support platform prototype that compares upfront purchases with monthly instalments through cash-flow projections, financial cushion analysis, and interactive scenario simulations.
       <br><br>
-      <code>JavaScript</code> <code>Web Development</code>
+      <code>JavaScript</code> <code>Python</code> <code>FastAPI</code> <code>SQLite</code>
       <br><br>
-      <a href="https://github.com/shubham20082026/OpenAI_ShowcaseFinale-2026_RoleRadar">
+      <a href="https://github.com/shubham20082026/purchaselens_pravritti3.0">
         <strong>Explore Project →</strong>
       </a>
       <br><br>
