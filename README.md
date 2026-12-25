@@ -1,4 +1,3 @@
-
 <!-- GitHub Profile README | Shubham Parmar -->
 
 <!-- NEON HEADER -->
@@ -17,7 +16,7 @@
   &nbsp; 🔴 &nbsp;
   <a href="#tech-stack">Tech Stack</a>
   &nbsp; 🔵 &nbsp;
-  <a href="#featured-projects">Projects</a>
+  <a href="https://github.com/shubham20082026?tab=repositories">Repositories</a>
   &nbsp; 🔴 &nbsp;
   <a href="#connect-with-me">Connect</a>
 </p>
@@ -58,86 +57,6 @@
 
 <p align="center">
   <sub>Languages and development tools I've worked with or am currently learning.</sub>
-</p>
-
-<br>
-
-<!-- FEATURED PROJECTS -->
-<h2 id="featured-projects" align="center">Featured Projects</h2>
-
-<p align="center">
-  A selection of projects developed through hackathons, experimentation, and independent exploration.
-</p>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>🔴 ReRoute</h3>
-      <strong>AgentOps 2026</strong>
-      <br><br>
-      An intelligent recovery system for cancelled food pickups, exploring automated decision-making, operational constraints, and reliable recovery workflows.
-      <br><br>
-      <code>Python</code> <code>Automation</code>
-      <br><br>
-      <a href="https://github.com/shubham20082026/ReRoute_AgentOps-26_ORIGINAL_anomaly">
-        <strong>Explore Project →</strong>
-      </a>
-      <br><br>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>⚡ AXIOM_zero</h3>
-      <strong>HackSprint 2026</strong>
-      <br>
-      <sub>Team Lead</sub>
-      <br><br>
-      A cybersecurity-focused platform prototype exploring threat monitoring, detection workflows, and automated security response.
-      <br><br>
-      <code>TypeScript</code> <code>Cybersecurity</code>
-      <br><br>
-      <a href="https://github.com/shubham20082026/HackSprint2026_AXIOM_zero">
-        <strong>Explore Project →</strong>
-      </a>
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>🔵 Smart India Hackathon</h3>
-      <strong>SIH 2026</strong>
-      <br><br>
-      A technology-driven project exploring monsoon prediction through data-oriented approaches and application development.
-      <br><br>
-      <code>TypeScript</code> <code>Data Applications</code>
-      <br><br>
-      <a href="https://github.com/shubham20082026/SIH-2026">
-        <strong>Explore Project →</strong>
-      </a>
-      <br><br>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>🟣 PurchaseLens</h3>
-      <strong>PRAVRITTI 3.0</strong>
-      <br>
-      <sub>Team Lead</sub>
-      <br><br>
-      A financial decision-support platform prototype that compares upfront purchases with monthly instalments through cash-flow projections, financial cushion analysis, and interactive scenario simulations.
-      <br><br>
-      <code>JavaScript</code> <code>Python</code> <code>FastAPI</code> <code>SQLite</code>
-      <br><br>
-      <a href="https://github.com/shubham20082026/purchaselens_pravritti3.0">
-        <strong>Explore Project →</strong>
-      </a>
-      <br><br>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<p align="center">
-  <a href="https://github.com/shubham20082026?tab=repositories">
-    <strong>〈 Explore All Repositories 〉</strong>
-  </a>
 </p>
 
 <br>
