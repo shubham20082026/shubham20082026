@@ -16,10 +16,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7EE787&center=true&vCenter=true&width=700&lines=%24+whoami;B.Tech+CSE+%40+MIT+Bengaluru;%24+make+ideas;%24+build+--learn+--improve" alt="Developer terminal" />
 
-[`main.cpp`](#maincpp) &nbsp;|&nbsp;
-[`stack.json`](#stackjson) &nbsp;|&nbsp;
-[`runtime.log`](#runtimelog) &nbsp;|&nbsp;
-[`connect.sh`](#connectsh)
+[`main.cpp`](#01--maincpp) &nbsp;|&nbsp;
+[`stack.json`](#02--stackjson) &nbsp;|&nbsp;
+[`runtime.log`](#03--runtimelog) &nbsp;|&nbsp;
+[`development.py`](#04--developmentpy) &nbsp;|&nbsp;
+[`repositories`](#05--repositories) &nbsp;|&nbsp;
+[`connect.sh`](#06--connectsh)
 
 </div>
 
