@@ -1,98 +1,201 @@
-<!-- GitHub Profile README | Shubham Parmar -->
 
-<!-- NEON HEADER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1744,50:7C3AED,100:00D9FF&height=240&section=header&text=Shubham%20Parmar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Engineering%20Ideas%20Into%20Reality&descAlignY=57&descSize=18" width="100%" alt="Shubham Parmar — Engineering Ideas Into Reality" />
-</p>
+<!--
+    FILE: README.md
+    AUTHOR: Shubham Parmar
+    STATUS: Under Continuous Development
+-->
 
-<!-- ANIMATED INTRO -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&height=60&lines=B.Tech+CSE+%40+MIT+Bengaluru;Software+Development+%7C+Problem+Solving;Turning+Ideas+Into+Working+Software" width="100%" alt="B.Tech CSE at MIT Bengaluru | Software Development | Problem Solving" />
-</p>
+<div align="center">
 
-<!-- NAVIGATION -->
-<p align="center">
-  <a href="#about-me">About</a>
-  &nbsp; 🔴 &nbsp;
-  <a href="#tech-stack">Tech Stack</a>
-  &nbsp; 🔵 &nbsp;
-  <a href="https://github.com/shubham20082026?tab=repositories">Repositories</a>
-  &nbsp; 🔴 &nbsp;
-  <a href="#connect-with-me">Connect</a>
-</p>
+# `<ShubhamParmar />`
 
-<br>
+> Engineering Ideas Into Reality.
 
-<!-- ABOUT -->
-<h2 id="about-me" align="center">About Me</h2>
+`~/developer $ ./initialize`
 
-<p align="center">
-  <strong>B.Tech Computer Science Engineering Student @ MIT Bengaluru</strong>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=7EE787&center=true&vCenter=true&width=750&lines=%24+initializing+developer...;%24+compiling+ideas...;%24+debugging+the+impossible...;%24+build+successful." width="100%" />
 
-<p align="center">
-  I'm <strong>Shubham Parmar</strong>, a developer who enjoys transforming ideas into functional software and exploring how technology can solve real-world problems.
-  <br><br>
-  My interests include <strong>Software Engineering, Full-Stack Development, Cybersecurity, Automation, and Intelligent Systems.</strong>
-  <br><br>
-  I enjoy experimenting with technologies, participating in hackathons, and building projects that challenge me to learn something new.
-</p>
 
-<p align="center">
-  🌱 <strong>Currently Learning:</strong> C++ · Data Structures & Algorithms · Object-Oriented Programming
-  <br>
-  ⚡ <strong>Currently Building:</strong> Practical applications, experimental systems, and hackathon projects
-  <br>
-  🎯 <strong>Focus:</strong> Strengthening fundamentals while building reliable, useful software
-</p>
+</div>
 
-<br>
+<div align="center">
 
-<!-- TECH STACK -->
-<h2 id="tech-stack" align="center">Tech Stack</h2>
+[`about.cpp`](#aboutcpp) ·
+[`stack.json`](#stackjson) ·
+[`runtime.log`](#runtimelog) ·
+[`repositories/`](https://github.com/shubham20082026?tab=repositories) ·
+[`connect.sh`](#connectsh)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,git,github,vscode&theme=dark&perline=10" width="620" alt="C, C++, Python, JavaScript, TypeScript, HTML, CSS, Git, GitHub, VS Code" />
-</p>
+</div>
 
-<p align="center">
-  <sub>Languages and development tools I've worked with or am currently learning.</sub>
-</p>
+---
 
-<br>
+### `about.cpp`
 
-<!-- CURRENT FOCUS -->
-<h2 align="center">What I'm Exploring</h2>
+```cpp
+#include <string>
+#include <vector>
 
-<p align="center">
-  🔴 <strong>Software Engineering</strong> — Building maintainable applications
-  <br><br>
-  🔵 <strong>Problem Solving</strong> — Strengthening programming and DSA fundamentals
-  <br><br>
-  🟣 <strong>Systems & Automation</strong> — Exploring practical development workflows
-</p>
+namespace shubham {
 
-<br>
+    class Developer {
+    public:
+        const std::string name = "Shubham Parmar";
+        const std::string university = "MIT Bengaluru";
+        const std::string degree = "B.Tech CSE";
 
-<!-- CONNECT -->
-<h2 id="connect-with-me" align="center">Connect With Me</h2>
+        std::vector<std::string> interests = {
+            "Software Engineering",
+            "Full-Stack Development",
+            "Cybersecurity",
+            "Automation",
+            "Intelligent Systems"
+        };
 
-<p align="center">
-  <a href="https://github.com/shubham20082026">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/shubham-parmar-05b731426/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+        std::string mission() {
+            return "Engineering Ideas Into Reality";
+        }
+    };
 
-<br>
+}
+```
 
-<!-- FOOTER -->
-<p align="center">
-  <strong>🔴 Keep Learning. Keep Building. Keep Improving. 🔵</strong>
-  <br><br>
-  <sub>Thanks for stopping by!</sub>
-</p>
+### `stack.json`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7C3AED,100:FF1744&height=120&section=footer" width="100%" alt="" />
+```json
+{
+    "languages": [
+        "C",
+        "C++",
+        "Python",
+        "JavaScript",
+        "TypeScript"
+    ],
+    "web": ["HTML", "CSS"],
+    "tools": ["Git", "GitHub", "VS Code"],
+    "dependencies": {
+        "curiosity": "latest",
+        "consistency": "required",
+        "learning": "continuous"
+    }
+}
+```
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,git,github,vscode&theme=dark&perline=10" width="580" />
+
+</div>
+
+### `runtime.log`
+
+```log
+[INFO]  Developer environment initialized.
+[INFO]  Academic environment: MIT Bengaluru.
+[INFO]  Program: Computer Science Engineering.
+
+[LOAD]  Data Structures & Algorithms
+[LOAD]  Object-Oriented Programming
+[LOAD]  Modern Software Development
+
+[EXEC]  Building practical applications...
+[EXEC]  Exploring experimental systems...
+[EXEC]  Participating in hackathons...
+[EXEC]  Strengthening programming fundamentals...
+
+[WARN]  Perfection not found.
+[INFO]  Continuous improvement enabled.
+[ OK ]  Developer process running.
+```
+
+### `development.py`
+
+```python
+class Development:
+
+    def __init__(self):
+        self.focus = {
+            "engineering": "Build maintainable software",
+            "problem_solving": "Strengthen DSA fundamentals",
+            "automation": "Simplify repetitive workflows",
+            "innovation": "Turn ideas into applications"
+        }
+
+    def run(self):
+        while True:
+            self.learn()
+            self.build()
+            self.debug()
+            self.improve()
+
+    # Development is an iterative process.
+    # There is no final version.
+```
+
+### `repositories/`
+
+```bash
+$ ls ~/development/
+
+  applications/
+  experiments/
+  hackathons/
+  problem-solving/
+  future-ideas/
+```
+
+<div align="center">
+
+<a href="https://github.com/shubham20082026?tab=repositories">
+    <img src="https://img.shields.io/badge/%24%20ls%20--all-Explore%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=58A6FF&labelColor=0D1117" />
+</a>
+
+</div>
+
+### `connect.sh`
+
+```bash
+#!/bin/bash
+
+export DEVELOPER="Shubham Parmar"
+export STATUS="Open to collaboration"
+
+# Establish a connection.
+# Build something meaningful.
+```
+
+<div align="center">
+
+<a href="https://github.com/shubham20082026">
+    <img src="https://img.shields.io/badge/github-shubham20082026-161B22?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
+</a>
+
+<a href="https://www.linkedin.com/in/shubham-parmar-05b731426/">
+    <img src="https://img.shields.io/badge/linkedin-Shubham%20Parmar-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF&labelColor=0D1117" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+```cpp
+int main() {
+    while (true) {
+        learn();
+        build();
+        improve();
+    }
+
+    return 0; // Unreachable.
+}
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=7EE787&center=true&vCenter=true&width=500&lines=%24+process+running...;%24+exit+requested;%24+exit+denied.+Still+learning." />
+
+<sub>EOF — End of file, not development.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=4&section=footer" width="100%" />
+
+</div>
