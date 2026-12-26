@@ -1,38 +1,34 @@
 
 <!--
-    FILE: README.md
-    AUTHOR: Shubham Parmar
-    STATUS: Under Continuous Development
+    README.md
+    Author: Shubham Parmar
+    Environment: Development
+    Status: Active
 -->
 
 <div align="center">
 
-# `<ShubhamParmar />`
+`🔴 🟡 🟢` &nbsp; `shubham@developer: ~/workspace`
 
-> Engineering Ideas Into Reality.
+# `Shubham Parmar`
 
-`~/developer $ ./initialize`
+**`// Engineering Ideas Into Reality`**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=7EE787&center=true&vCenter=true&width=750&lines=%24+initializing+developer...;%24+compiling+ideas...;%24+debugging+the+impossible...;%24+build+successful." width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7EE787&center=true&vCenter=true&width=700&lines=%24+whoami;B.Tech+CSE+%40+MIT+Bengaluru;%24+make+ideas;%24+build+--learn+--improve" alt="Developer terminal" />
 
-
-</div>
-
-<div align="center">
-
-[`about.cpp`](#aboutcpp) ·
-[`stack.json`](#stackjson) ·
-[`runtime.log`](#runtimelog) ·
-[`repositories/`](https://github.com/shubham20082026?tab=repositories) ·
+[`main.cpp`](#maincpp) &nbsp;|&nbsp;
+[`stack.json`](#stackjson) &nbsp;|&nbsp;
+[`runtime.log`](#runtimelog) &nbsp;|&nbsp;
 [`connect.sh`](#connectsh)
 
 </div>
 
 ---
 
-### `about.cpp`
+### `01 / main.cpp`
 
 ```cpp
+#include <iostream>
 #include <string>
 #include <vector>
 
@@ -44,7 +40,7 @@ namespace shubham {
         const std::string university = "MIT Bengaluru";
         const std::string degree = "B.Tech CSE";
 
-        std::vector<std::string> interests = {
+        const std::vector<std::string> interests = {
             "Software Engineering",
             "Full-Stack Development",
             "Cybersecurity",
@@ -52,15 +48,21 @@ namespace shubham {
             "Intelligent Systems"
         };
 
-        std::string mission() {
+        std::string mission() const {
             return "Engineering Ideas Into Reality";
         }
     };
 
+} // namespace shubham
+
+int main() {
+    shubham::Developer developer;
+    std::cout << developer.mission() << '\n';
+    return 0;
 }
 ```
 
-### `stack.json`
+### `02 / stack.json`
 
 ```json
 {
@@ -71,131 +73,138 @@ namespace shubham {
         "JavaScript",
         "TypeScript"
     ],
-    "web": ["HTML", "CSS"],
-    "tools": ["Git", "GitHub", "VS Code"],
-    "dependencies": {
-        "curiosity": "latest",
-        "consistency": "required",
-        "learning": "continuous"
-    }
+    "web": [
+        "HTML",
+        "CSS"
+    ],
+    "development_tools": [
+        "Git",
+        "GitHub",
+        "VS Code"
+    ],
+    "environment": "continuous_learning"
 }
 ```
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,git,github,vscode&theme=dark&perline=10" width="580" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,git,github,vscode&theme=dark&perline=10" width="580" alt="Development technologies" />
+
+<sub>Technologies I've worked with or am currently learning.</sub>
 
 </div>
 
-### `runtime.log`
+### `03 / runtime.log`
 
-```log
-[INFO]  Developer environment initialized.
-[INFO]  Academic environment: MIT Bengaluru.
-[INFO]  Program: Computer Science Engineering.
+```text
+[BOOT]  Initializing developer environment...
 
+[ OK ]  Computer Science & Engineering
+[ OK ]  MIT Bengaluru
+[ OK ]  Development environment initialized
+
+[LOAD]  C++ Programming
 [LOAD]  Data Structures & Algorithms
 [LOAD]  Object-Oriented Programming
-[LOAD]  Modern Software Development
 
-[EXEC]  Building practical applications...
-[EXEC]  Exploring experimental systems...
-[EXEC]  Participating in hackathons...
-[EXEC]  Strengthening programming fundamentals...
+[EXEC]  Building practical applications
+[EXEC]  Exploring new technologies
+[EXEC]  Participating in hackathons
+[EXEC]  Solving computational problems
 
-[WARN]  Perfection not found.
-[INFO]  Continuous improvement enabled.
-[ OK ]  Developer process running.
+[INFO]  Learning is an ongoing process.
+[INFO]  Development remains active.
+
+[RUN ]  Awaiting next challenge...
 ```
 
-### `development.py`
+### `04 / development.py`
 
 ```python
 class Development:
+    """Current development priorities."""
 
     def __init__(self):
         self.focus = {
-            "engineering": "Build maintainable software",
-            "problem_solving": "Strengthen DSA fundamentals",
-            "automation": "Simplify repetitive workflows",
-            "innovation": "Turn ideas into applications"
+            "engineering": "Maintainable software",
+            "algorithms": "Efficient problem solving",
+            "automation": "Simplified workflows",
+            "innovation": "Ideas into applications"
         }
 
-    def run(self):
-        while True:
-            self.learn()
-            self.build()
-            self.debug()
-            self.improve()
-
-    # Development is an iterative process.
-    # There is no final version.
+    def get_focus(self):
+        return self.focus
 ```
 
-### `repositories/`
+### `05 / repositories`
 
 ```bash
-$ ls ~/development/
+$ git remote -v
 
-  applications/
-  experiments/
-  hackathons/
-  problem-solving/
-  future-ideas/
+origin  https://github.com/shubham20082026
 ```
 
 <div align="center">
 
 <a href="https://github.com/shubham20082026?tab=repositories">
-    <img src="https://img.shields.io/badge/%24%20ls%20--all-Explore%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=58A6FF&labelColor=0D1117" />
+    <img src="https://img.shields.io/badge/git-Explore%20Repositories-161B22?style=for-the-badge&logo=git&logoColor=F05032&labelColor=0D1117" alt="Explore repositories" />
 </a>
 
 </div>
 
-### `connect.sh`
+### `06 / connect.sh`
 
 ```bash
 #!/bin/bash
 
-export DEVELOPER="Shubham Parmar"
-export STATUS="Open to collaboration"
+GITHUB="github.com/shubham20082026"
+LINKEDIN="linkedin.com/in/shubham-parmar-05b731426"
 
-# Establish a connection.
-# Build something meaningful.
+echo "Establishing connection..."
+echo "Let's build something meaningful."
 ```
 
 <div align="center">
 
 <a href="https://github.com/shubham20082026">
-    <img src="https://img.shields.io/badge/github-shubham20082026-161B22?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
+    <img src="https://img.shields.io/badge/GitHub-shubham20082026-161B22?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
 </a>
 
 <a href="https://www.linkedin.com/in/shubham-parmar-05b731426/">
-    <img src="https://img.shields.io/badge/linkedin-Shubham%20Parmar-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF&labelColor=0D1117" />
+    <img src="https://img.shields.io/badge/LinkedIn-Shubham%20Parmar-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF&labelColor=0D1117" alt="LinkedIn" />
 </a>
 
 </div>
 
 ---
 
-<div align="center">
+### `07 / philosophy.cpp`
 
 ```cpp
-int main() {
-    while (true) {
-        learn();
-        build();
-        improve();
-    }
+// Development is an iterative process.
 
-    return 0; // Unreachable.
+while (true) {
+    learn();
+    build();
+    debug();
+    improve();
 }
+
+// There is no final version.
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=7EE787&center=true&vCenter=true&width=500&lines=%24+process+running...;%24+exit+requested;%24+exit+denied.+Still+learning." />
+---
 
-<sub>EOF — End of file, not development.</sub>
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=4&section=footer" width="100%" />
+`● Online` &nbsp;|&nbsp;
+`UTF-8` &nbsp;|&nbsp;
+`C++` &nbsp;|&nbsp;
+`⎇ main` &nbsp;|&nbsp;
+`Development in progress`
+
+<br>
+
+**`// EOF — End of file, not development.`**
 
 </div>
