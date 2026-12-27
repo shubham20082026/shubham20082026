@@ -30,60 +30,35 @@
 ### `01 / main.cpp`
 
 ```cpp
-#include <iostream>
 #include <string>
 #include <vector>
 
 namespace shubham {
 
-    class Developer {
-    public:
-        const std::string name = "Shubham Parmar";
-        const std::string university = "MIT Bengaluru";
-        const std::string degree = "B.Tech CSE";
+    struct Developer {
+        std::string name = "Shubham Parmar";
+        std::string university = "MIT Bengaluru";
+        std::string degree = "B.Tech CSE";
 
-        const std::vector<std::string> interests = {
+        std::vector<std::string> interests = {
             "Software Engineering",
             "Full-Stack Development",
             "Cybersecurity",
             "Automation",
             "Intelligent Systems"
         };
-
-        std::string mission() const {
-            return "Engineering Ideas Into Reality";
-        }
     };
 
 } // namespace shubham
-
-int main() {
-    shubham::Developer developer;
-    std::cout << developer.mission() << '\n';
-    return 0;
-}
 ```
 
 ### `02 / stack.json`
 
 ```json
 {
-    "languages": [
-        "C",
-        "C++",
-        "Python",
-        "JavaScript",
-        "TypeScript"
-    ],
-    "web": [
-        "HTML",
-        "CSS"
-    ],
-    "development_tools": [
-        "Git",
-        "GitHub",
-        "VS Code"
-    ],
+    "languages": ["C", "C++", "Python", "JavaScript", "TypeScript"],
+    "web": ["HTML", "CSS"],
+    "tools": ["Git", "GitHub", "VS Code"],
     "environment": "continuous_learning"
 }
 ```
@@ -100,9 +75,6 @@ int main() {
 
 ```text
 [BOOT]  Initializing developer environment...
-
-[ OK ]  Computer Science & Engineering
-[ OK ]  MIT Bengaluru
 [ OK ]  Development environment initialized
 
 [LOAD]  C++ Programming
@@ -110,12 +82,9 @@ int main() {
 [LOAD]  Object-Oriented Programming
 
 [EXEC]  Building practical applications
-[EXEC]  Exploring new technologies
+[EXEC]  Exploring emerging technologies
 [EXEC]  Participating in hackathons
 [EXEC]  Solving computational problems
-
-[INFO]  Learning is an ongoing process.
-[INFO]  Development remains active.
 
 [RUN ]  Awaiting next challenge...
 ```
@@ -126,23 +95,18 @@ int main() {
 class Development:
     """Current development priorities."""
 
-    def __init__(self):
-        self.focus = {
-            "engineering": "Maintainable software",
-            "algorithms": "Efficient problem solving",
-            "automation": "Simplified workflows",
-            "innovation": "Ideas into applications"
-        }
-
-    def get_focus(self):
-        return self.focus
+    focus = {
+        "engineering": "Maintainable software",
+        "algorithms": "Efficient problem solving",
+        "automation": "Simplified workflows",
+        "innovation": "Ideas into applications"
+    }
 ```
 
 ### `05 / repositories`
 
 ```bash
 $ git remote -v
-
 origin  https://github.com/shubham20082026
 ```
 
@@ -159,24 +123,13 @@ origin  https://github.com/shubham20082026
 ```bash
 #!/bin/bash
 
-GITHUB="github.com/shubham20082026"
-LINKEDIN="linkedin.com/in/shubham-parmar-05b731426"
-
 echo "Establishing connection..."
 echo "Let's build something meaningful."
 ```
 
-<div align="center">
-
-<a href="https://github.com/shubham20082026">
-    <img src="https://img.shields.io/badge/GitHub-shubham20082026-161B22?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
-</a>
-
-<a href="https://www.linkedin.com/in/shubham-parmar-05b731426/">
-    <img src="https://img.shields.io/badge/LinkedIn-Shubham%20Parmar-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF&labelColor=0D1117" alt="LinkedIn" />
-</a>
-
-</div>
+<p align="center">
+<a href="https://github.com/shubham20082026"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/shubham-parmar-05b731426/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" /></a>
+</p>
 
 ---
 
