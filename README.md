@@ -14,7 +14,7 @@
 
 **`// Engineering Ideas Into Reality`**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7EE787&center=true&vCenter=true&width=700&lines=%24+whoami;B.Tech+CSE+%40+MIT+Bengaluru;%24+make+ideas;%24+build+--learn+--improve" alt="Developer terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=7EE787&center=true&vCenter=true&width=700&lines=%24+whoami;B.Tech+CSE+%40+MIT+Bengaluru" alt="Developer terminal" />
 
 [`main.cpp`](#01--maincpp) &nbsp;|&nbsp;
 [`stack.json`](#02--stackjson) &nbsp;|&nbsp;
@@ -147,6 +147,12 @@ while (true) {
 
 // There is no final version.
 ```
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=1200&color=7EE787&center=true&vCenter=true&width=650&lines=%24+make+ideas;%24+build+--learn+--improve;%24+git+commit+-m+%22Better+than+yesterday%22;%24+exit;%5BSYSTEM%5D+Development+still+in+progress..." alt="Development terminal" />
+
+</div>
 
 ---
 
