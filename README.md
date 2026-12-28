@@ -105,11 +105,6 @@ class Development:
 
 ### `05 / repositories`
 
-```bash
-$ git remote -v
-origin  https://github.com/shubham20082026
-```
-
 <div align="center">
 
 <a href="https://github.com/shubham20082026?tab=repositories">
