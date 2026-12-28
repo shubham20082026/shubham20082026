@@ -10,7 +10,7 @@
 
 `🔴 🟡 🟢` &nbsp; `shubham@developer: ~/workspace`
 
-# `Shubham Parmar`
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=38&color=7EE787&center=true&vCenter=true&repeat=false&duration=1&pause=0&width=650&height=65&lines=Shubham+Parmar" alt="Shubham Parmar" />
 
 **`// Engineering Ideas Into Reality`**
 
